@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BISTRO CAFE | UAI</title>
+    <!--linking font values for icon-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <!-- linking swiper css -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header / navbar  -->
+    <header>
+        <nav class="navbar section-content">
+            <a href="#" class="nav-logo">
+                <h2 class="logo-text"> ☕<i> Café Bistro</i></h2>
+            </a>
+
+            <ul class="nav-menu">
+                <button id="menu-close-button" class="fas fa-times"></button>
+                <li class="nav-item">
+                    <a href="#HOME" class="nav-link">HOME</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#abt" class="nav-link">ABOUT</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#MNU" class="nav-link">MENU</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#TEST" class="nav-link">TESTIMONIALS</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#GALLERY" class="nav-link">GALLERY</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#CONTACT" class="nav-link">CONTACT</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link login-btn" id="login-button">LOGIN</a>
+                </li>
+            </ul>
+            <button id="menu-open-button" class="fas fa-bars"></button>
+        </nav>
+    </header>
+
+    <!-- Login Modal -->
+    <div id="login-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="login-container">
+                <div class="auth-tabs">
+                    <button class="auth-tab active" data-tab="login">Login</button>
+                    <button class="auth-tab" data-tab="signup">Sign Up</button>
+                </div>
+                <div id="login-tab" class="auth-content active">
+                    <h2>Login to Café Bistro</h2>
+                    <form id="login-form">
+                        <div class="form-group">
+                            <label for="login-email">Email</label>
+                            <input type="email" id="login-email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="login-password">Password</label>
+                            <input type="password" id="login-password" required>
+                        </div>
+                        <div class="form-group remember-me">
+                            <input type="checkbox" id="remember">
+                            <label for="remember">Remember me</label>
+                        </div>
+                        <button type="submit" class="submit-btn">Login</button>
+                    </form>
+                </div>
+                <div id="signup-tab" class="auth-content">
+                    <h2>Sign Up for Café Bistro</h2>
+                    <form id="signup-form">
+                        <div class="form-group">
+                            <label for="signup-name">Full Name</label>
+                            <input type="text" id="signup-name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="signup-email">Email</label>
+                            <input type="email" id="signup-email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="signup-password">Password</label>
+                            <input type="password" id="signup-password" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="signup-confirm-password">Confirm Password</label>
+                            <input type="password" id="signup-confirm-password" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="signup-phone">Phone Number</label>
+                            <input type="tel" id="signup-phone" required>
+                        </div>
+                        <button type="submit" class="submit-btn">Sign Up</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <!-- Hero section -->
+        <div id="HOME">
+            <section class="hero section">
+                <div class="section-content">
+                    <div class="hero-details">
+                        <h2 class="title"><i> Golden Hour Bistro</i></h2>
+                        <h3 class="subtitle">"Where the Light is Perfect, and the Food Even Better."</h3>
+                        <p class="description">"Located in UNIVERSAL AI UNIVERSITY, The Golden Hour Bistro Café offers a cozy ambiance and a menu full of fresh, vibrant flavors. Whether you're here for a coffee break, a meal, or to enjoy good company, we promise a delightful experience every time."</p>
+                        <div class="buttons">
+                            <a href="#MNU" class="button order-now">Order Now</a>
+                            <a href="#CONTACT" class="button contact-us">Contact us</a>
+                        </div>
+                    </div>
+                    <div class="hero-image-wrapper">
+                        <img src="coffee-hero-section.png" alt="Hero" class="hero-image">
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- About section -->
+        <div id="abt">
+            <section class="about-section">
+                <div class="section-content">
+                    <div class="about-image-wrapper">
+                        <img src="about-image.jpeg" alt="About" class="about-image" style="width: 500px; height: 500px; border-radius: var(--border-radius-circle);">
+                    </div>
+                    <div class="about-details">
+                        <h2 class="section-title">About Us</h2>
+                        <p class="description">"The Golden Hour Bistro Café is a cozy spot located in the heart of UNIVERSAL AI UNIVERSITY. We offer a variety of delicious food and drink options, all made with fresh, high-quality ingredients. Our menu features a mix of classic favorites and unique creations, so there's something for everyone to enjoy. Whether you're here for a quick coffee break, a leisurely meal, or just to relax and unwind, we promise a delightful experience every time."</p>
+                        <div class="social-link-list">
+                            <br>
+                            <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Menu section -->
+        <div id="MNU">
+            <section class="menu-section">
+                <h2 class="section-title" style="color: white;">Our Menu</h2>
+                
+                <!-- Menu Categories Navigation -->
+                <div class="menu-categories">
+                    <button class="category-btn active" data-category="all">All</button>
+                    <button class="category-btn" data-category="hot-beverages">Hot Beverages</button>
+                    <button class="category-btn" data-category="cold-beverages">Cold Beverages</button>
+                    <button class="category-btn" data-category="refreshment">Refreshments</button>
+                    <button class="category-btn" data-category="special-combo">Special Combos</button>
+                    <button class="category-btn" data-category="desserts">Desserts</button>
+                    <button class="category-btn" data-category="burger-frenchfries">Burgers & Fries</button>
+                </div>
+                
+                <div class="section-content">
+                    <!-- All Menu Items -->
+                    <ul class="menu-list" id="all-menu">
+                        <li class="menu-item" data-category="hot-beverages">
+                            <img src="hot-beverages.png" alt="Hot Beverages" class="menu-image">
+                            <h3 class="name">Hot Beverages</h3>
+                            <p class="text">A steaming cup on a chilly day, melting worries, sip by sip.</p>
+                            <button class="view-items-btn" data-category="hot-beverages">View Items</button>
+                        </li>
+                        <li class="menu-item" data-category="cold-beverages">
+                            <img src="cold-beverages.png" alt="cold-beverages" class="menu-image">
+                            <h3 class="name">Cold-Beverages</h3>
+                            <p class="text">Chilled flavors, summer delight, one cold sip makes everything right!.</p>
+                            <button class="view-items-btn" data-category="cold-beverages">View Items</button>
+                        </li>
+                        <li class="menu-item" data-category="refreshment">
+                            <img src="refreshment.png" alt="refreshment" class="menu-image">
+                            <h3 class="name">Refreshment</h3>
+                            <p class="text">Beat the heat, feel the chill, a refreshing sip, a moment to thrill!</p>
+                            <button class="view-items-btn" data-category="refreshment">View Items</button>
+                        </li>
+                        <li class="menu-item" data-category="special-combo">
+                            <img src="special-combo.png" alt="special-combo" class="menu-image">
+                            <h3 class="name">Special-Combo</h3>
+                            <p class="text">Crispy, juicy, hot, and fresh, a combo meal you won't forget!!</p>
+                            <button class="view-items-btn" data-category="special-combo">View Items</button>
+                        </li>
+                        <li class="menu-item" data-category="desserts">
+                            <img src="desserts.png" alt="desserts" class="menu-image">
+                            <h3 class="name">Desserts</h3>
+                            <p class="text">A spoonful of sweetness, a heart full of cheer, desserts make joy crystal clear!.</p>
+                            <button class="view-items-btn" data-category="desserts">View Items</button>
+                        </li>
+                        <li class="menu-item" data-category="burger-frenchfries">
+                            <img src="burger-frenchfries.png" alt="burger-frenchfries" class="menu-image">
+                            <h3 class="name">Burger-Frenchfries</h3>
+                            <p class="text">Crispy fries, cheesy dreams, burgers and fries – the perfect team!</p>
+                            <button class="view-items-btn" data-category="burger-frenchfries">View Items</button>
+                        </li>
+                    </ul>
+                    
+                    <!-- Category Specific Menu Items -->
+                    <div class="category-menu" id="hot-beverages-menu">
+                        <h3 class="category-title">Hot Beverages</h3>
+                        <ul class="category-items">
+                            <li class="category-item">
+                                <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Espresso" class="item-image">
+                                <div class="item-details">
+                                    <h4>Espresso</h4>
+                                    <p>Rich, concentrated coffee served in a small cup</p>
+                                    <span class="price">₹80</span>
+                                    <button class="add-to-cart">Add to Cart</button>
+                                </div>
+                            </li>
+                            <li class="category-item">
+                                <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Cappuccino" class="item-image">
+                                <div class="item-details">
+                                    <h4>Cappuccino</h4>
+                                    <p>Espresso with steamed milk and foam</p>
+                                    <span class="price">₹120</span>
+                                    <button class="add-to-cart">Add to Cart</button>
+                                </div>
+                            </li>
+                            <li class="category-item">
+                                <img src="https://images.unsplash.com/photo-1577968897966-3d4325b36b61?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Latte" class="item-image">
+                                <div class="item-details">
+                                    <h4>Latte</h4>
+                                    <p>Espresso with steamed milk and a light layer of foam</p>
+                                    <span class="price">₹130</span>
+                                    <button class="add-to-cart">Add to Cart</button>
+                                </div>
+                            </li>
+                            <li class="category-item">
+                                <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Hot Chocolate" class="item-image">
+                                <div class="item-details">
+                                    <h4>Hot Chocolate</h4>
+                                    <p>Rich chocolate with steamed milk and whipped cream</p>
+                                    <span class="price">₹150</span>
+                                    <button class="add-to-cart">Add to Cart</button>
+                                </div>
+                            </li>
+                        </ul>
+                        <button class="back-to-menu">Back to Menu</button>
+                    </div>
+                    
+                    <div class="category-menu" id="cold-beverages-menu">
+                        <h3 class="category-title">Cold Beverages</h3>
+                        <ul class="category-items">
+                            <li class="category-item">
+                                <img src="https://images.unsplash.com/photo-1595981267035-7b04ca84a82d?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Iced Coffee" class="item-image">
+                                <div class="item-details">
+                                    <h4>Iced Coffee</h4>
+                                    <p>Chilled coffee served over ice</p>
+                                    <span class="price">₹100</span>
+                                    <button class="add-to-cart">Add to Cart</button>
+                                </div>
+                            </li>
+                            <li class="category-item">
+                                <img src="https://images.unsplash.com/photo-1586195831800-24f14c992cea?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Cold Brew" class="item-image">
+                                <div class="item-details">
+                                    <h4>Cold Brew</h4>
+                                    <p>Smooth, less acidic coffee brewed with cold water</p>
+                                    <span class="price">₹140</span>
+                                    <button class="add-to-cart">Add to Cart</button>
+                                </div>
+                            </li>
+                            <li class="category-item">
+                                <img src="https://images.unsplash.com/photo-1553909489-cd47e0907980?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Iced Latte" class="item-image">
+                                <div class="item-details">
+                                    <h4>Iced Latte</h4>
+                                    <p>Espresso with cold milk and ice</p>
+                                    <span class="price">₹130</span>
+                                    <button class="add-to-cart">Add to Cart</button>
+                                </div>
+                            </li>
+                            <li class="category-item">
+                                <img src="https://images.unsplash.com/photo-1594631252845-29fc4cc8cde9?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Frappuccino" class="item-image">
+                                <div class="item-details">
+                                    <h4>Frappuccino</h4>
+                                    <p>Blended coffee with ice, milk, and whipped cream</p>
+                                    <span class="price">₹180</span>
+                                    <button class="add-to-cart">Add to Cart</button>
+                                </div>
+                            </li>
+                        </ul>
+                        <button class="back-to-menu">Back to Menu</button>
+                    </div>
+                    
+                    <div class="category-menu" id="refreshment-menu">
+                        <h3 class="category-title">Refreshments</h3>
+                        <ul class="category-items">
+                            <li class="category-item">
+                                <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Fresh Juice" class="item-image">
+                                <div class="item-details">
+                                    <h4>Fresh Juice</h4>
+                                    <p>Freshly squeezed seasonal fruits</p>
+                                    <span class="price">₹120</span>
+                                    <button class="add-to-cart">Add to Cart</button>
+                                </div>
+                            </li>
+                            <li class="category-item">
+                                <img src="https://images.unsplash.com/photo-1571950006518-b265b2a3d93c?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Iced Tea" class="item-image">
+                                <div class="item-details">
+                                    <h4>Iced Tea</h4>
+                                    <p>Refreshing tea served with ice and lemon</p>
+                                    <span class="price">₹90</span>
+                                    <button class="add-to-cart">Add to Cart</button>
+                                </div>
+                            </li>
+                            <li class="category-item">
+                                <img src="https://images.unsplash.com/photo-1560508179-b2c9a3f8e92b?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Lemonade" class="item-image">
+                                <div class="item-details">
+                                    <h4>Lemonade</h4>
+                                    <p>Classic lemonade with a hint of mint</p>
+                                    <span class="price">₹100</span>
+                                    <button class="add-to-cart">Add to Cart</button>
+                                </div>
+                            </li>
+                            <li class="category-item">
+                                <img src="https://images.unsplash.com/photo-1595981267035-7b04ca84a82d?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Smoothie" class="item-image">
+                                <div class="item-details">
+                                    <h4>Smoothie</h4>
+                                    <p>Blended fruits with yogurt and honey</p>
+                                    <span class="price">₹160</span>
+                                    <button class="add-to-cart">Add to Cart</button>
+                                </div>
+                            </li>
+                        </ul>
+                        <button class="back-to-menu">Back to Menu</button>
+                    </div>
+                    
+                    <div class="category-menu" id="special-combo-menu">
+                        <h3 class="category-title">Special Combos</h3>
+                        <ul class="category-items">
+                            <li class="category-item">
+                                <img src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Breakfast Combo" class="item-image">
+                                <div class="item-details">
+                                    <h4>Breakfast Combo</h4>
+                                    <p>Eggs, toast, coffee, and fresh fruit</p>
+                                    <span class="price">₹250</span>
+                                    <button class="add-to-cart">Add to Cart</button>
+                                </div>
+                            </li>
+                            <li class="category-item">
+                                <img src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Lunch Combo" class="item-image">
+                                <div class="item-details">
+                                    <h4>Lunch Combo</h4>
+                                    <p>Sandwich, fries, and a drink</p>
+                                    <span class="price">₹300</span>
+                                    <button class="add-to-cart">Add to Cart</button>
+                                </div>
+                            </li>
+                            <li class="category-item">
+                                <img src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Coffee & Cake" class="item-image">
+                                <div class="item-details">
+                                    <h4>Coffee & Cake</h4>
+                                    <p>Any coffee with a slice of cake</p>
+                                    <span class="price">₹200</span>
+                                    <button class="add-to-cart">Add to Cart</button>
+                                </div>
+                            </li>
+                            <li class="category-item">
+                                <img src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Family Combo" class="item-image">
+                                <div class="item-details">
+                                    <h4>Family Combo</h4>
+                                    <p>4 burgers, 2 large fries, and 4 drinks</p>
+                                    <span class="price">₹800</span>
+                                    <button class="add-to-cart">Add to Cart</button>
+                                </div>
+                            </li>
+                        </ul>
+                        <button class="back-to-menu">Back to Menu</button>
+                    </div>
+                    
+                    <div class="category-menu" id="desserts-menu">
+                        <h3 class="category-title">Desserts</h3>
+                        <ul class="category-items">
+                            <li class="category-item">
+                                <img src="https://images.unsplash.com/photo-1587314168485-3236d6710814?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Chocolate Cake" class="item-image">
+                                <div class="item-details">
+                                    <h4>Chocolate Cake</h4>
+                                    <p>Rich chocolate cake with ganache</p>
+                                    <span class="price">₹180</span>
+                                    <button class="add-to-cart">Add to Cart</button>
+                                </div>
+                            </li>
+                            <li class="category-item">
+                                <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Cheesecake" class="item-image">
+                                <div class="item-details">
+                                    <h4>Cheesecake</h4>
+                                    <p>Creamy cheesecake with berry compote</p>
+                                    <span class="price">₹200</span>
+                                    <button class="add-to-cart">Add to Cart</button>
+                                </div>
+                            </li>
+                            <li class="category-item">
+                                <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Tiramisu" class="item-image">
+                                <div class="item-details">
+                                    <h4>Tiramisu</h4>
+                                    <p>Coffee-flavored Italian dessert</p>
+                                    <span class="price">₹220</span>
+                                    <button class="add-to-cart">Add to Cart</button>
+                                </div>
+                            </li>
+                            <li class="category-item">
+                                <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Ice Cream" class="item-image">
+                                <div class="item-details">
+                                    <h4>Ice Cream</h4>
+                                    <p>Assorted flavors with toppings</p>
+                                    <span class="price">₹150</span>
+                                    <button class="add-to-cart">Add to Cart</button>
+                                </div>
+                            </li>
+                        </ul>
+                        <button class="back-to-menu">Back to Menu</button>
+                    </div>
+                    
+                    <div class="category-menu" id="burger-frenchfries-menu">
+                        <h3 class="category-title">Burgers & Fries</h3>
+                        <ul class="category-items">
+                            <li class="category-item">
+                                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Classic Burger" class="item-image">
+                                <div class="item-details">
+                                    <h4>Classic Burger</h4>
+                                    <p>Beef patty with lettuce, tomato, and cheese</p>
+                                    <span class="price">₹220</span>
+                                    <button class="add-to-cart">Add to Cart</button>
+                                </div>
+                            </li>
+                            <li class="category-item">
+                                <img src="https://images.unsplash.com/photo-1585109649139-366815a0d713?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Veggie Burger" class="item-image">
+                                <div class="item-details">
+                                    <h4>Veggie Burger</h4>
+                                    <p>Plant-based patty with fresh vegetables</p>
+                                    <span class="price">₹200</span>
+                                    <button class="add-to-cart">Add to Cart</button>
+                                </div>
+                            </li>
+                            <li class="category-item">
+                                <img src="https://images.unsplash.com/photo-1585109649139-366815a0d713?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Chicken Burger" class="item-image">
+                                <div class="item-details">
+                                    <h4>Chicken Burger</h4>
+                                    <p>Grilled chicken with special sauce</p>
+                                    <span class="price">₹240</span>
+                                    <button class="add-to-cart">Add to Cart</button>
+                                </div>
+                            </li>
+                            <li class="category-item">
+                                <img src="https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="French Fries" class="item-image">
+                                <div class="item-details">
+                                    <h4>French Fries</h4>
+                                    <p>Crispy golden fries with seasoning</p>
+                                    <span class="price">₹120</span>
+                                    <button class="add-to-cart">Add to Cart</button>
+                                </div>
+                            </li>
+                        </ul>
+                        <button class="back-to-menu">Back to Menu</button>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Testimonials section -->
+        <div id="TEST">
+            <section class="testimonials-section">
+                <h2 class="section-title">Testimonials</h2>
+                <div class="section-content">
+                    <div class="slider-container swiper">
+                        <div class="slider-wrapper">
+                            <ul class="testimonials-list swiper-wrapper">
+                                <li class="testimonial swiper-slide">
+                                    <img src="user-1.jpg" alt="Testimonial 1" class="testimonial-image" style="width: 100px; height: 100px; border-radius: 50%;">
+                                    <h3 class="name">HARSH</h3>
+                                    <i class="feedback">"Cozy ambiance, delicious food, and excellent service—perfect for any time of day!"</i>
+                                </li>
+                                <li class="testimonial swiper-slide">
+                                    <img src="user-2.jpg" alt="Testimonial 2" class="testimonial-image" style="width: 100px; height: 100px; border-radius: 50%;">
+                                    <h3 class="name">YUVRAJ</h3>
+                                    <i class="feedback">"Friendly staff, charming atmosphere, and amazing flavors—love this place!"</i>
+                                </li>
+                                <li class="testimonial swiper-slide">
+                                    <img src="user-3.jpg" alt="Testimonial 3" class="testimonial-image" style="width: 100px; height: 100px; border-radius: 50%;">
+                                    <h3 class="name">DHRUV</h3>
+                                    <i class="feedback">"Fresh ingredients, beautifully presented dishes, and a welcoming vibe!"</i>
+                                </li>
+                                <li class="testimonial swiper-slide">
+                                    <img src="user-4.jpg" alt="Testimonial 4" class="testimonial-image" style="width: 100px; height: 100px; border-radius: 50%;">
+                                    <h3 class="name">ABDULLA</h3>
+                                    <i class="feedback">"A hidden gem with fantastic food, great service, and a relaxing atmosphere."</i>
+                                </li>
+                                <li class="testimonial swiper-slide">
+                                    <img src="user-5.jpg" alt="Testimonial 5" class="testimonial-image" style="width: 100px; height: 100px; border-radius: 50%;">
+                                    <h3 class="name">ZAMEER</h3>
+                                    <i class="feedback">"A perfect blend of cozy ambiance, great coffee, and delicious food!"</i>
+                                </li>
+                            </ul>
+                            <div class="swiper-slide-button swiper-pagination"></div>
+                            <div class="swiper-slide-button swiper-button-prev"></div>
+                            <div class="swiper-slide-button swiper-button-next"></div>
+                        </div>
+                    </div>
+                    
+                    <!-- Review Form -->
+                    <div class="review-form-container">
+                        <h3>Leave Your Review</h3>
+                        <form id="review-form">
+                            <div class="rating">
+                                <span>Your Rating:</span>
+                                <div class="stars">
+                                    <i class="far fa-star" data-rating="1"></i>
+                                    <i class="far fa-star" data-rating="2"></i>
+                                    <i class="far fa-star" data-rating="3"></i>
+                                    <i class="far fa-star" data-rating="4"></i>
+                                    <i class="far fa-star" data-rating="5"></i>
+                                </div>
+                            </div>
+                            <input type="text" placeholder="Your Name" required>
+                            <textarea placeholder="Your Review" required></textarea>
+                            <button type="submit" class="submit-review">Submit Review</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Gallery section -->
+        <div id="GALLERY">
+            <section class="gallery-section">
+                <h2 class="section-title">Gallery</h2>
+                <div class="section-content">
+                    <ul class="gallery-list">
+                        <li class="gallery-item">
+                            <img src="gallery-1.jpg" alt="gallery" class="gallery-image">
+                        </li>
+                        <li class="gallery-item">
+                            <img src="gallery-2.jpg" alt="gallery" class="gallery-image">
+                        </li>
+                        <li class="gallery-item">
+                            <img src="gallery-3.jpg" alt="gallery" class="gallery-image">
+                        </li>
+                        <li class="gallery-item">
+                            <img src="gallery-4.jpg" alt="gallery" class="gallery-image">
+                        </li>
+                        <li class="gallery-item">
+                            <img src="gallery-5.jpg" alt="gallery" class="gallery-image">
+                        </li>
+                        <li class="gallery-item">
+                            <img src="gallery-6.jpg" alt="gallery" class="gallery-image">
+                        </li>
+                        <li class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxzZWFyY2h8M3x8Y2FmZSUyMGZvb2R8ZW58MHx8MHx8&auto=format&fit=crop&w=500&q=60" alt="gallery" class="gallery-image">
+                        </li>
+                        <li class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxzZWFyY2h8NXx8Y2FmZSUyMGZvb2R8ZW58MHx8MHx8&auto=format&fit=crop&w=500&q=60" alt="gallery" class="gallery-image">
+                        </li>
+                        <li class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1619096252214-ef06c45683e3?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxzZWFyY2h8MTB8fGNhZmUlMjBmb29kfGVufDB8fDB8fA%3D%3D&auto=format&fit=crop&w=500&q=60" alt="gallery" class="gallery-image">
+                        </li>
+                    </ul>
+                </div>
+            </section>
+        </div>
+
+        <!-- Contact section -->
+        <div id="CONTACT">
+            <section class="contact-section">
+                <h2 class="section-title">Contact Us</h2>
+                <div class="section-content">
+                    <div class="contact-info-container">
+                        <ul class="contact-info-list">
+                            <li class="contact-info">
+                                <i class="fa-solid fa-location-crosshairs"></i>
+                                <p>123 UAIU, Karjat, India</p>
+                            </li>
+                            <li class="contact-info">
+                                <i class="fa-solid fa-envelope"></i>
+                                <p>info@bistrocafe.com</p>
+                            </li>
+                            <li class="contact-info">
+                                <i class="fa-solid fa-phone"></i>
+                                <p>+91 341-512074</p>
+                            </li>
+                            <li class="contact-info">
+                                <i class="fa-solid fa-clock"></i>
+                                <p>Monday-Saturday: 11:00 AM - 12:00 PM</p>
+                            </li>
+                            <li class="contact-info">
+                                <i class="fa-solid fa-clock"></i>
+                                <p>Sunday: Closed</p>
+                            </li>
+                            <li class="contact-info">
+                                <i class="fa-solid fa-globe"></i>
+                                <p>www.bistrocafe.com</p>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="form-container">
+                        <form action="#" class="contact-form">
+                            <input type="text" placeholder="Your Name" class="form-input" required>
+                            <input type="email" placeholder="Your Email" class="form-input" required>
+                            <textarea placeholder="Your Message" class="form-input" required></textarea>
+                            <button type="submit" class="submit-button">Submit</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="section-content">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2 class="logo-text">☕<i> Café Bistro</i></h2>
+                    <p>Where the Light is Perfect, and the Food Even Better.</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#HOME">Home</a></li>
+                        <li><a href="#abt">About</a></li>
+                        <li><a href="#MNU">Menu</a></li>
+                        <li><a href="#TEST">Testimonials</a></li>
+                        <li><a href="#GALLERY">Gallery</a></li>
+                        <li><a href="#CONTACT">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h3>Follow Us</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-newsletter">
+                    <h3>Subscribe to Newsletter</h3>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your Email" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Café Bistro. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="close-cart">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items will be added here dynamically -->
+        </div>
+        <div class="cart-total">
+            <p>Total: <span id="cart-total-amount">₹0</span></p>
+        </div>
+        <button class="checkout-btn">Checkout</button>
+    </div>
+    <div class="cart-overlay" id="cart-overlay"></div>
+
+    <!-- linking swiper script -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- linking custom script -->
+    <script src="script.js"></script>
+</body>
+
+</html>
