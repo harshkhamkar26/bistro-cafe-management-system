@@ -1,54 +1,61 @@
-# Bistro Cafe Website
+# Bistro Café — Cafe Management & Ordering System
 
-A modern cafe website with user authentication and menu management.
+A web-based café experience combining a customer-facing menu and ordering interface with account and order-related workflows.
 
-## Features
+## Project scope
 
-- User authentication (login/signup)
-- Menu browsing
-- Shopping cart
-- Testimonials
-- Gallery
-- Contact form
+- Responsive café website and menu browsing
+- User registration and login
+- Shopping cart interactions
+- Contact, gallery, and testimonial sections
+- Backend authentication endpoints
+- MongoDB/Mongoose persistence with a local fallback, where configured
 
-## Prerequisites
+## Technology
 
-- Node.js (v14 or higher)
-- MongoDB (v4.4 or higher)
-- npm or yarn
+- HTML, CSS, JavaScript
+- Node.js and Express
+- MongoDB and Mongoose
+- JWT-based authentication
+- bcrypt password hashing
 
-## Setup
+## Local setup
 
-1. Clone the repository
-2. Install dependencies:
+1. Clone the repository.
+2. Install the project dependencies:
+
    ```bash
    npm install
    ```
-3. Make sure MongoDB is running on your system
-4. Start the server:
+
+3. Configure the environment variables required by the server. Do not commit a real `.env` file or secrets.
+4. Start the application using the script defined in `package.json`:
+
    ```bash
    npm start
    ```
-5. Open `index.html` in your browser
 
-## Development
+   For development, use `npm run dev` if that script is available.
 
-To run the server in development mode with auto-reload:
-```bash
-npm run dev
-```
+5. Open the frontend entry page as configured by the project.
 
-## API Endpoints
+> Database availability depends on the local MongoDB configuration. If MongoDB is not running, check the application’s configured fallback behavior and server logs.
 
-- POST `/api/signup` - Register a new user
-- POST `/api/login` - Login user
+## API
 
-## Technologies Used
+The documented authentication routes include:
 
-- HTML5
-- CSS3
-- JavaScript (Vanilla)
-- Node.js
-- Express.js
-- MongoDB
-- JWT for authentication 
+- `POST /api/signup` — register a user
+- `POST /api/login` — authenticate a user
+
+Check the server source for the current route implementation and request schema.
+
+## Security notes
+
+- Keep JWT secrets and database credentials in environment variables.
+- Use strong, unique secrets outside development.
+- Never commit user data or production credentials.
+
+## Maintainer
+
+**Harsh Khamkar** · [GitHub profile](https://github.com/harshkhamkar26)
